@@ -8,7 +8,7 @@
     --accent-color: #AE1E23;
     --micro-accent-color: #D49B2A;
 
-    --header-special-font-family: "UnifrakturCook", "Just Me Again Down Here", "Kablammo", "Mystery Quest", "Pixelify Sans", "Rubik Glitch", "Skranji", "Special Elite", serif;
+    --header-special-font-family: "UnifrakturCook", "Just Me Again Down Here", "Kablammo", "Cinzel", "Mystery Quest", "Pixelify Sans", "Rubik Glitch", "Skranji", "Special Elite", serif;
     --header-font-family: "Lora", "DM Sans", serif;
     --body-font-family: "DM Sans", serif;
 }
@@ -27,11 +27,38 @@ body {
     position: fixed;
     top: 0;
     left: 0;
-    width: 100%;
+    width: 100vw;
     height: 80px;
     z-index: 1000;
     border-bottom: var(--micro-accent-color) solid 2px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 30px;
 }
+
+.top-header-caption {
+    font-size: 2em;
+    font-family: "Cinzel";
+    color: var(--text-color);
+
+}
+
+.top-header-links {
+    padding: 0px;
+    list-style-type: none;
+    display: flex;
+    gap: 24px;
+    margin-right: 90px;
+}
+
+.top-header-links a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 1.25em;
+    font-family: var(--header-font-family);
+}
+
 
 .header {
     flex-basis: 200px;
