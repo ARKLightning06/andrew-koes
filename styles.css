@@ -63,10 +63,12 @@ body {
 .header {
     flex-basis: 200px;
     background: var(--background-color);
-    flex-direction: column;
     padding: 200px;
     position: relative;
     overflow: hidden;
+    display: grid;
+    grid-template: 60px 1fr / 1fr 400px;
+    grid-auto-flow: column;
 }
 
 .header::before {
@@ -104,6 +106,105 @@ content: "";
     font-family: var(--header-special-font-family);
     color: var(--accent-color);
     font-size: 6em;
+    margin-left: 30px;
+    width: 500px;
+    height: 150px;
+}
+
+.pfp-flipper {
+    height: 320px;
+    width: 320px;
+    perspective: 1000;
+}
+
+.pfp-flipper-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s ease;
+    transform-style: preserve-3d; /* Keeps child elements in 3D space */
+}
+
+.pfp-flipper:hover .pfp-flipper-inner {
+    transform: rotateY(180deg);
+}
+
+.pfp-flipper-front {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden; /* Hides the face when turned away */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.pfp-flipper-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden; /* Hides the face when turned away */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    transform: rotateY(180deg); /* Pre-rotates the back so it faces away initially */
+}
+
+
+
+
+.header-pfp-border {
+    height: 320px;
+    grid-row: span 2;
+    justify-self: end;
+    aspect-ratio: 1/cos(30deg);
+    clip-path: polygon(50% -50%,100% 50%,50% 150%,0 50%);
+    object-fit: cover;
+    margin-top: -40px;
+    background: var(--micro-accent-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.header-pfp {
+    height: 300px;
+    grid-row: span 2;
+    justify-self: end;
+    aspect-ratio: 1/cos(30deg);
+    clip-path: polygon(50% -50%,100% 50%,50% 150%,0 50%);
+    object-fit: cover;    
+}
+
+.header-pfp-back {
+    height: 300px;
+    grid-row: span 2;
+    justify-self: end;
+    aspect-ratio: 1/cos(30deg);
+    clip-path: polygon(50% -50%,100% 50%,50% 150%,0 50%);
+    object-fit: cover;    
+    background: var(--background-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-pfp-back-interior {
+    background: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--header-font-family);
+    width: 80%;
+    height: 200px;
+    font-size: 1em;
+    text-align: center;
+}
+
+.pfp-back-interior-header {
+    font-size: 2em;
+    font-weight: bold;
 }
 
 .content {
