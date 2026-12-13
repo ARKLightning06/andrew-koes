@@ -1,5 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Just+Me+Again+Down+Here&family=Kablammo&family=Lora:ital,wght@0,400..700;1,400..700&family=Mystery+Quest&family=Pixelify+Sans:wght@400..700&family=Rubik+Glitch&family=Skranji:wght@400;700&family=Special+Elite&family=UnifrakturCook:wght@700&display=swap');
 
+
+/* root section */
 :root {
     --text-color: #1C1917;
     --muted-color: #6E675F;
@@ -20,6 +22,11 @@ body {
     margin: 0px;
     position: relative;
 }
+
+
+
+
+/* top header styling  */
 
 .top-header {
     background: var(--surface-color);
@@ -57,7 +64,28 @@ body {
     color: var(--text-color);
     font-size: 1.25em;
     font-family: var(--header-font-family);
+    position: relative;
 }
+
+.top-header-links a::after {
+    content: "";
+    position: absolute;
+    height: 3px;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    background: var(--micro-accent-color);
+    transition: width .2s;
+}
+
+.top-header-links a:hover::after {
+    width: 100%;
+}
+
+
+
+
+/* header styling  */
 
 
 .header {
@@ -152,9 +180,6 @@ content: "";
     transform: rotateY(180deg); /* Pre-rotates the back so it faces away initially */
 }
 
-
-
-
 .header-pfp-border {
     height: 320px;
     grid-row: span 2;
@@ -196,16 +221,37 @@ content: "";
     background: var(--background-color);
     color: var(--text-color);
     font-family: var(--header-font-family);
-    width: 80%;
-    height: 200px;
+    width: 320px;
+    height: 260px;
     font-size: 1em;
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .pfp-back-interior-header {
     font-size: 2em;
     font-weight: bold;
+    width: 70%;
 }
+
+.pfp-back-interior-middle {
+    width: 95%;
+    display: block;
+}
+
+.pfp-back-interior-edges {
+    width: 80%;
+    display: block;
+}
+
+
+
+
+
+
+/* main content styling */
 
 .content {
     display: flex;
@@ -214,24 +260,19 @@ content: "";
 
 
 .left-sidebar {
-    flex-basis: 600px;
+    flex-basis: 200px;
     flex-grow: 1;
     flex-shrink: 1;
     background: var(--background-color);
-    min-width: 200px;
-    position: sticky;
-    top: 0px;
-    align-self: flex-start;
-    height: 100vh;
+    min-width: 150px
 }
 
 .right-sidebar {
-  flex-basis: 300px;
-  flex-grow: 1;
-  flex-shrink: 1;
-  background: var(--background-color);
-  min-width: 25px;
-
+    flex-basis: 200px;
+    flex-grow: 1;
+    flex-shrink: 1;
+    background: var(--background-color);
+    min-width: 150px;
 }
 
 .middle-body {
@@ -239,13 +280,99 @@ content: "";
     flex-shrink: 1;
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
     gap: 16px;
     padding: 24px;
     background: var(--background-color);
     flex-basis: 1800px;
 }
 
+.middle-body-section-middle {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: center;
+    margin-top: 100px;
+    border-top: 2px solid transparent;
+    border-image: linear-gradient(to right, transparent, var(--micro-accent-color), transparent) 1;
+    padding-top: 100px;
+}
+
+.middle-body-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 100px;
+    border-top: 2px solid transparent;
+    border-image: linear-gradient(to right, transparent, var(--micro-accent-color), transparent) 1;
+    padding-top: 100px;
+
+}
+
+.left-side > :nth-child(1) {
+    justify-self: left;
+    width: 40%;
+}
+.left-side > :nth-child(2) {
+    justify-self: right;
+    width: 60%;
+}
+.right-side > :nth-child(1) {
+    justify-self: left;
+    width: 60%;
+}
+.right-side > :nth-child(2) {
+    justify-self: right;
+    width: 40%;
+}
+
+.middle-body-section-header {
+    color: var(--accent-color);
+    font-size: 4em;
+    font-family: var(--header-font-family);
+    font-weight: bold;
+    text-align: center;
+    align-self: center;
+}
+
+.middle-body-body {
+    color: var(--text-color);
+    font-size: 2em;
+    font-family: var(--body-font-family);
+    padding: 20px;
+}
+
+.middle-body-img-grid {
+    display: grid;
+    grid-template: 327px 327px / 285px 285px 285px;
+    margin-right: -200px;
+    margin-top: -100px;
+}
+
+.grid-left {
+    margin-top: 162.5px;
+}
+
+.middle-body-img-grid .header-pfp-border {
+    background: var(--accent-color);
+}
+
+/* .header-pfp-peru,
+.header-pfp-beaver,
+.header-pfp-frisbee,
+.header-pfp-zelda,
+.header-pfp-tent,
+.header-pfp-sunset {
+
+} */
+
+
+
+
+
+
+/* footer styling */
 
 .footer {
   background: var(--accent-color);
@@ -261,3 +388,58 @@ content: "";
 
 
 
+
+
+/* random styling */
+
+
+.in-text-link {
+    text-decoration: underline;
+    text-decoration-color: var(--micro-accent-color);
+    font-style: italic;
+    color: inherit;
+}
+
+.fancy-gold {
+    color: var(--micro-accent-color);
+    font-family: "Cinzel", serif;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.lift-element,
+.top-header-links a,
+.middle-body-section-header {
+  display: inline-block; 
+  transition: transform 0.25s ease;
+}
+
+.lift-element:hover,
+.top-header-links a:hover,
+.middle-body-section-header:hover {
+  transform: translateY(-4px);
+}
+
+.wonky-spin {
+  display: inline-block;
+  transform-origin: center; /* Keeps the spin centered */
+}
+
+.wonky-spin:hover {
+  animation: wonkySpin 0.6s ease-in-out;
+}
+
+@keyframes wonkySpin {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  30% {
+    transform: rotate(-25deg) scale(0.9); /* Winds up backward slightly */
+  }
+  75% {
+    transform: rotate(380deg) scale(1.1); /* Overshoots the full spin */
+  }
+  100% {
+    transform: rotate(360deg) scale(1); /* Settles back into place */
+  }
+}
