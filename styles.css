@@ -197,8 +197,6 @@ content: "";
 
 .header-pfp {
     height: 300px;
-    grid-row: span 2;
-    justify-self: end;
     aspect-ratio: 1/cos(30deg);
     clip-path: polygon(50% -50%,100% 50%,50% 150%,0 50%);
     object-fit: cover;    
@@ -206,8 +204,6 @@ content: "";
 
 .header-pfp-back {
     height: 300px;
-    grid-row: span 2;
-    justify-self: end;
     aspect-ratio: 1/cos(30deg);
     clip-path: polygon(50% -50%,100% 50%,50% 150%,0 50%);
     object-fit: cover;    
@@ -222,7 +218,7 @@ content: "";
     color: var(--text-color);
     font-family: var(--header-font-family);
     width: 320px;
-    height: 260px;
+    max-height: 300px;
     font-size: 1em;
     text-align: center;
     display: flex;
