@@ -371,13 +371,14 @@ content: "";
 
 .portfolio-dropdown {
     background-color: var(--surface-color);
-    width: 90%;
+    width: 100%;
     color: var(--text-color);
     font-family: var(--header-font-family);
     font-size: 2em;
     font-weight: bold;
     padding: 10px;
     text-align: left;
+    border-radius: 20px;
 }
 
 .portfolio-dropdown-content {
@@ -416,6 +417,45 @@ content: "";
     border-top: 12px solid var(--text-color);
     transition: transform 0.2s ease;
     transform-origin: center;
+}
+
+.portfolio-card {
+    background: var(--background-color);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.portfolio-card-inner {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+}
+
+.portfolio-card-tagline {
+    font-style: italic;
+    font-size: 0.6em;
+    font-weight: normal;
+}
+
+.portfolio-card-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.portfolio-card-img img {
+    height: 400px;
+    border-radius: 20px;
+}
+
+.portfolio-card-header a {
+    text-decoration: underline;
+    text-decoration-color: var(--micro-accent-color);
+    color: inherit;
 }
 
 /* footer styling */
