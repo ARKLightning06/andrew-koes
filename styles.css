@@ -469,7 +469,7 @@ content: "";
 }
 
 .portfolio-card-img img {
-    min-width: 600px;
+    min-width: 700px;
     border-radius: 20px;
     flex-basis: 700px;
 }
@@ -514,6 +514,8 @@ content: "";
     margin: 0;
     padding: 0;
     vertical-align: baseline;
+    text-indent: 0px;
+
 }
 
 .fancy-gold {
