@@ -476,6 +476,9 @@ content: "";
 .portfolio-card-img iframe {
     /* min-width: 700px; */
     width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    object-position: top;
     border-radius: 20px;
 }
 
