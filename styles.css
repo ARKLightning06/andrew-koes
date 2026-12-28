@@ -21,6 +21,7 @@ body {
     align-items: stretch;
     margin: 0px;
     position: relative;
+    width: 100vw;
 }
 
 
@@ -344,7 +345,7 @@ content: "";
 .middle-body-img-grid {
     display: grid;
     grid-template: 327px 327px / 285px 285px 285px;
-    margin-right: -200px;
+    margin-right: -100px;
     margin-top: -100px;
 }
 
@@ -471,11 +472,11 @@ content: "";
     justify-content: center;
 }
 
-.portfolio-card-img img {
+.portfolio-card-img img,
+.portfolio-card-img iframe {
     /* min-width: 700px; */
     width: 100%;
     border-radius: 20px;
-    flex-basis: 700px;
 }
 
 .portfolio-card-header a {
