@@ -480,6 +480,12 @@ content: "";
     color: inherit;
 }
 
+.odin-dropdowns {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+
 /* footer styling */
 
 .footer {
