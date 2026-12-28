@@ -426,6 +426,7 @@ content: "";
     border-radius: 20px;
     display: flex;
     justify-content: space-between;
+    gap: 10px;
     align-items: center;
 }
 
@@ -439,6 +440,26 @@ content: "";
     font-style: italic;
     font-size: 0.6em;
     font-weight: normal;
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    padding-left: 0px;
+}
+
+.portfolio-card-tagline li {
+    text-decoration: none;
+    background: var(--accent-color);
+    color: var(--background-color);
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.portfolio-card-body {
+    font-size: 0.6em;
+    font-weight: normal;
+    text-indent: 1em;
+    margin-top: 20px;
 }
 
 .portfolio-card-img {
@@ -448,8 +469,9 @@ content: "";
 }
 
 .portfolio-card-img img {
-    height: 400px;
+    min-width: 600px;
     border-radius: 20px;
+    flex-basis: 700px;
 }
 
 .portfolio-card-header a {
@@ -478,12 +500,14 @@ content: "";
 
 /* random styling */
 
-
 .in-text-link {
     text-decoration: underline;
     text-decoration-color: var(--micro-accent-color);
     font-style: italic;
     color: inherit;
+    margin: 0;
+    padding: 0;
+    vertical-align: baseline;
 }
 
 .fancy-gold {
