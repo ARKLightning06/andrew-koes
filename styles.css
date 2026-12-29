@@ -366,6 +366,10 @@ content: "";
 
 } */
 
+.left-align {
+    align-self: flex-start;
+}
+
 .right-align {
     align-self: flex-end;
 }
@@ -520,7 +524,7 @@ content: "";
 .odin-dropdowns {
     width: 100%;
     display: flex;
-    justify-content: flex-end;
+    justify-content: center;
 }
 
 .odin-dropdown-inner {
