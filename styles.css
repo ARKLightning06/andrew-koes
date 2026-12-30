@@ -508,6 +508,10 @@ content: "";
     object-position: left;
 }
 
+.portfolio-card-img .img-contains {
+    object-fit: contain;
+}
+
 .odin-img-div {
     padding: 10px;
     display: flex;
